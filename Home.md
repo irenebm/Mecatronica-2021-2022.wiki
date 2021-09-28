@@ -1,1 +1,1 @@
-# wiki que alojará la bitácora de trabajo personal de la asignatura Mecatrónica
+# Bitácora de trabajo personal de la asignatura Mecatrónica
