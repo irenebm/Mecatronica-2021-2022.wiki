@@ -1,5 +1,5 @@
 ### test1.svg
-```
+```xml
 <?xml version="1.0" standalone="no"?>
 <svg width="4cm" height="4cm" viewBox="0 0 400 400"
      xmlns="http://www.w3.org/2000/svg" version="1.1">
