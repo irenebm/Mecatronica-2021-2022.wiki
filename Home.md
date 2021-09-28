@@ -11,3 +11,5 @@ Esto es una prueba, es un texto en markdown...
 Hola como estas
 que pasa
 como sale esto
+
+Esto si que es un salto de linea (2 veces al enter)
