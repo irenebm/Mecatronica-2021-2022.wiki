@@ -43,3 +43,5 @@ Esta *palabra* estará en cursiva
 #### Imagen
 
 ![](url de la imagen)
+
+![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/Logo-urjc.png)
