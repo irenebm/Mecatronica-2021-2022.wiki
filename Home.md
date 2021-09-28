@@ -39,3 +39,7 @@ Esto es una lista enumerada
 
 Esta **palabra** estará en negrita porque se considera importante  
 Esta *palabra* estará en cursiva
+
+#### Imagen
+
+![](url de la imagen)
