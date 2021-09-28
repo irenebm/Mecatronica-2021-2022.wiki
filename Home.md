@@ -47,4 +47,5 @@ Esta *palabra* estará en cursiva
 ![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/Logo-urjc.png)
 
 #### Enlaces
+
 Hoy vamos a usar el programa [Inkscape](https://inkscape.org/)
