@@ -58,3 +58,10 @@ Instrucciones
     Instruccion 1
     Instruccion 2
 ```
+
+##### Lenguaje concreto
+
+```python
+def hola(a):
+    print("Hola")
+```
