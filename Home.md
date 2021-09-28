@@ -37,5 +37,5 @@ Esto es una lista enumerada
 
 #### Formato palabras 
 
-Esta **palabra** estará en negrita porque se considera importante
+Esta **palabra** estará en negrita porque se considera importante  
 Esta *palabra* estará en cursiva
