@@ -49,3 +49,12 @@ Esta *palabra* estará en cursiva
 #### Enlaces
 
 Hoy vamos a usar el programa [Inkscape](https://inkscape.org/)
+
+#### Codigo
+
+```
+Esto si que tiene espacios     hola
+Instrucciones
+    Instruccion 1
+    Instruccion 2
+```
