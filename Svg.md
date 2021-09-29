@@ -11,3 +11,6 @@
         fill="red" stroke="blue" stroke-width="3" />
 </svg>
 ```
+
+Obtenemos:  
+![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/svg/test1.svg)
