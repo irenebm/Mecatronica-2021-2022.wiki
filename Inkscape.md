@@ -11,4 +11,4 @@
 ![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/svg/reto4.svg)
 
 ## Reto 5: Calcando a Peper
-![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/svg/reto4.svg)
+![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/svg/reto5.svg)
