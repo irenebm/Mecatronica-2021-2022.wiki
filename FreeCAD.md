@@ -11,5 +11,5 @@
 ## Reto 6: Anillo osito
 ![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/FreeCAD/reto6.png)
 ## Reto 7: Anillo de diablillo
-
+![](https://github.com/irenebm/Mecatronica-2021-2022/blob/main/FreeCAD/reto7.png)
 ## Reto 8: Pieza retro: marcianito del space invaders
